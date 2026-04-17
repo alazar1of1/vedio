@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alazar Agumas Creative Video Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Alazar</a>
+            <ul class="nav-menu">
+                <li><a href="#about">home</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </button>
+        </div>
+    </nav>
+
+   
+   
+        <div class="scroll-indicator">
+            <span>Scroll Down</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Passionate About Visual Storytelling</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="about-img-wrapper">
+                        <img src="logo.png" alt="Alazar Agumas- Video Editor">
+                        <div class="about-img-overlay"></div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Hello, I'm Alazar</h3>
+                    <p>With over 1 years of experience in video editing, I've had the privilege of working with diverse clients ranging from indie filmmakers to major brands. My journey began when I discovered my love for transforming raw footage into compelling visual narratives.</p>
+                    <p>I believe every frame tells a story, and my mission is to make those stories resonate with audiences. From fast-paced social media content to cinematic brand films, I bring creativity, precision, and technical expertise to every project.</p>
+                    <p>When I'm not editing, you'll find me exploring new cinema, experimenting with color grading techniques, or watching behind-the-scenes content to stay inspired.</p>
+                    <div class="skills-section">
+                        <h4>My Skills</h4>
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <i class="fas fa-film"></i>
+                                <span>Video Editing</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-palette"></i>
+                                <span>Color Correction</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-magic"></i>
+                                <span>Motion Graphics</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-volume-up"></i>
+                                <span>Sound Design</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Social Media Reels</span>
+                            </div>
+                            <div class="skill-item">
+                                <i class="fab fa-youtube"></i>
+                                <span>YouTube Videos</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-desc">A selection of my recent work across various genres and platforms</p>
+            </div>
+            <div class="portfolio-grid">
+                <div class="project-card" data-category="commercial">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=600&h=400&fit=crop" alt="Nike Campaign">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Commercial</span>
+                        <h3 class="project-title">Nike Summer Campaign</h3>
+                        <p class="project-client">Nike Inc.</p>
+                        <p class="project-desc">Dynamic sports commercial featuring athlete testimonials and high-energy action sequences.</p>
+                        <div class="project-links">
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="music">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&h=400&fit=crop" alt="Music Video">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Music Video</span>
+                        <h3 class="project-title">Midnight Dreams</h3>
+                        <p class="project-client">Luna Ray</p>
+                        <p class="project-desc">Cinematic music video with dreamy visuals and narrative storytelling.</p>
+                        <div class="project-links">
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="wedding">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=400&fit=crop" alt="Wedding Film">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Wedding</span>
+                        <h3 class="project-title">Sarah & James</h3>
+                        <p class="project-client">Private Client</p>
+                        <p class="project-desc">Emotional wedding film capturing intimate moments and celebration highlights.</p>
+                        <div class="project-links">
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-link"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="youtube">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?w=600&h=400&fit=crop" alt="Travel Vlog">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">YouTube</span>
+                        <h3 class="project-title">Hidden Gems of Japan</h3>
+                        <p class="project-client">Travel With Kate</p>
+                        <p class="project-desc">Engaging travel vlog with seamless transitions and dynamic pacing.</p>
+                        <div class="project-links">
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="commercial">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop" alt="Product Video">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Product</span>
+                        <h3 class="project-title">SoundPro Elite Launch</h3>
+                        <p class="project-client">SoundPro</p>
+                        <p class="project-desc">Product launch video showcasing headphones with immersive 3D animation.</p>
+                        <div class="project-links">
+                            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="instagram">
+                    <div class="project-thumbnail">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=600&h=400&fit=crop" alt="Instagram Reels">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Instagram</span>
+                        <h3 class="project-title">Beauty Brand Reels</h3>
+                        <p class="project-client">Glow Cosmetics</p>
+                        <p class="project-desc">Series of engaging reels with trending transitions and effects.</p>
+                        <div class="project-links">
+                            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Services</span>
+                <h2 class="section-title">What I Offer</h2>
+                <p class="section-desc">Professional video editing services tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3 class="service-title">YouTube Editing</h3>
+                    <p class="service-desc">Engaging YouTube videos with professional editing, thumbnails, and SEO optimization to grow your channel.</p>
+                    <ul class="service-features">
+                        <li>Intro & Outro Animation</li>
+                        <li>Jump Cuts & Pacing</li>
+                        <li>Background Music</li>
+                        <li>Captions & Subtitles</li>
+                    </ul>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="service-badge">Popular</div>
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">Instagram Reels</h3>
+                    <p class="service-desc">Trendy, viral-worthy reels optimized for the Instagram algorithm with trending audio and effects.</p>
+                    <ul class="service-features">
+                        <li>Trending Transitions</li>
+                        <li>Text Overlays</li>
+                        <li>Beat Sync</li>
+                        <li>Hashtag Research</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+                    <h3 class="service-title">Commercial Videos</h3>
+                    <p class="service-desc">High-impact commercials for TV, digital ads, and social media that capture your brand essence.</p>
+                    <ul class="service-features">
+                        <li>Brand Integration</li>
+                        <li>Motion Graphics</li>
+                        <li>Color Grading</li>
+                        <li>Multiple Formats</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="service-title">Wedding Videos</h3>
+                    <p class="service-desc">Beautiful wedding films that capture every precious moment and emotion of your special day.</p>
+                    <ul class="service-features">
+                        <li>Highlight Reel</li>
+                        <li>Full Ceremony Edit</li>
+                        <li>Drone Footage</li>
+                        <li>Custom Music</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3 class="service-title">Promotional Videos</h3>
+                    <p class="service-desc">Compelling promotional content for events, product launches, and brand awareness campaigns.</p>
+                    <ul class="service-features">
+                        <li>Brand Storytelling</li>
+                        <li>Animation</li>
+                        <li>Voice Over</li>
+                        <li>Social Adaptations</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contact</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <p class="section-desc">Have a project in mind? Let's create something amazing</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:alazar1of1@gmail.com">alazar1of1@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/1234567890" target="_blank">+251 992 837336</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <span>south west, mizan-Tepi</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <h4>Follow Me</h4>
+                        <div class="social-icons">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.youtube.com/@just_ok-T" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder="abebe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="abebe@gmail.com">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required placeholder="Project Inquiry">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">AM</a>
+                    <p>Transforming raw footage into visual masterpieces since 2017.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 Alazar Agumas. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
